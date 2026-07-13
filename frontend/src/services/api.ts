@@ -47,7 +47,7 @@ export interface WorkflowLog {
   id: string
   agent_name: string
   action: string
-  result: Record<string, unknown>
+  result: Record<string, any>
   timestamp: string
 }
 

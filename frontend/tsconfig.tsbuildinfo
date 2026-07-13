@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/metricspanel.tsx","./src/components/ordercard.tsx","./src/components/statusbadge.tsx","./src/components/workflowtimeline.tsx","./src/pages/approvalqueue.tsx","./src/pages/dashboard.tsx","./src/pages/orderdetail.tsx","./src/pages/orders.tsx","./src/services/api.ts"],"version":"5.9.3"}
